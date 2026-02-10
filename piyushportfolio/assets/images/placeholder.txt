@@ -1,0 +1,17 @@
+Image Placeholders Directory
+
+This directory should contain the following images:
+
+1. profile.jpg - Professional headshot (300x300px recommended)
+2. project1.jpg - E-commerce platform screenshot
+3. project2.jpg - DevOps pipeline visualization
+4. project3.jpg - Data analytics dashboard
+5. project4.jpg - Task management app interface
+
+You can replace these with actual project screenshots and your professional photo.
+
+For now, you can use placeholder images from:
+- https://picsum.photos/300/300 (for profile)
+- https://picsum.photos/400/250 (for project images)
+
+Or create simple colored rectangles as placeholders until you have actual images.

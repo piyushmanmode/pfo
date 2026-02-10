@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Piyush Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Piyush</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <h1>My Tech Journey</h1>
+            <p>Sharing insights, tutorials, and experiences from my development journey</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-posts">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Featured Post -->
+                <article class="blog-post featured">
+                    <div class="post-image">
+                        <img src="assets/images/blog1.jpg" alt="Building My First Full-Stack App">
+                        <div class="post-category">Tutorial</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                March 15, 2024
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                8 min read
+                            </span>
+                        </div>
+                        <h2>Building My First Full-Stack E-commerce Application</h2>
+                        <p>A comprehensive guide on how I built my first full-stack e-commerce application using React, Node.js, and MongoDB. From planning to deployment, here's everything I learned...</p>
+                        <div class="post-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Full-Stack</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Regular Posts -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="assets/images/blog2.jpg" alt="Docker for Beginners">
+                        <div class="post-category">DevOps</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                March 8, 2024
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                5 min read
+                            </span>
+                        </div>
+                        <h3>Docker Containerization: A Beginner's Journey</h3>
+                        <p>My experience learning Docker and how containerization changed my development workflow. Tips and tricks for getting started...</p>
+                        <div class="post-tags">
+                            <span class="tag">Docker</span>
+                            <span class="tag">DevOps</span>
+                            <span class="tag">Containers</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="assets/images/blog3.jpg" alt="Data Structures and Algorithms">
+                        <div class="post-category">Programming</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                February 28, 2024
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                6 min read
+                            </span>
+                        </div>
+                        <h3>Mastering Data Structures: My Study Strategy</h3>
+                        <p>How I approached learning data structures and algorithms, including resources, practice problems, and implementation tips...</p>
+                        <div class="post-tags">
+                            <span class="tag">DSA</span>
+                            <span class="tag">Programming</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="assets/images/blog4.jpg" alt="AWS Cloud Journey">
+                        <div class="post-category">Cloud</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                February 20, 2024
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                7 min read
+                            </span>
+                        </div>
+                        <h3>My AWS Cloud Practitioner Certification Journey</h3>
+                        <p>The complete roadmap I followed to pass the AWS Cloud Practitioner exam, including study materials and hands-on practice...</p>
+                        <div class="post-tags">
+                            <span class="tag">AWS</span>
+                            <span class="tag">Cloud</span>
+                            <span class="tag">Certification</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="assets/images/blog5.jpg" alt="Git and GitHub">
+                        <div class="post-category">Tools</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                February 12, 2024
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                4 min read
+                            </span>
+                        </div>
+                        <h3>Git Workflow Best Practices for Students</h3>
+                        <p>Essential Git commands and workflows every computer science student should know for effective version control...</p>
+                        <div class="post-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">Version Control</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="assets/images/blog6.jpg" alt="Hackathon Experience">
+                        <div class="post-category">Experience</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                February 5, 2024
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                5 min read
+                            </span>
+                        </div>
+                        <h3>Winning My First Hackathon: Lessons Learned</h3>
+                        <p>Reflections on my first hackathon experience, the challenges faced, teamwork dynamics, and what led to our victory...</p>
+                        <div class="post-tags">
+                            <span class="tag">Hackathon</span>
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Experience</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#" class="page-btn active">1</a>
+                <a href="#" class="page-btn">2</a>
+                <a href="#" class="page-btn">3</a>
+                <a href="#" class="page-btn">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to get notified about new blog posts and tech insights</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Piyush. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/piyush" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/piyush" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:piyush@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/blog.js"></script>
+</body>
+</html>
